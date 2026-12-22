@@ -292,6 +292,52 @@
     .footer-col p { line-height: 1.6; margin-bottom: 10px; }
     .footer-bottom { max-width: 1140px; margin: 0 auto; border-top: 1px solid #334155; padding-top: 20px; text-align: center; font-size: 0.82rem; }
 
+    /* Topical Cluster Box */
+.adc-cluster-box {
+  max-width: 1100px;
+  margin: 36px auto;
+  padding: 26px 22px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+}
+.adc-cluster-box h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 16px;
+}
+.adc-cluster-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+}
+.adc-cluster-item {
+  display: block;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 15px 16px;
+  text-decoration: none;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+.adc-cluster-item:hover {
+  border-color: #0284c7;
+  transform: translateY(-2px);
+}
+.adc-cluster-item strong {
+  display: block;
+  color: #0369a1;
+  font-size: 0.96rem;
+  margin-bottom: 4px;
+}
+.adc-cluster-item span {
+  display: block;
+  color: #475569;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
     /* Floating Mobile Bar */
     .mobile-bar { display: none; position: fixed; bottom: 0; left: 0; right: 0; background: #fff; border-top: 1px solid var(--border); padding: 10px 16px; z-index: 999; box-shadow: 0 -4px 12px rgba(0,0,0,0.08); }
     .mobile-bar-inner { display: flex; gap: 10px; }
