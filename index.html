@@ -91,6 +91,41 @@
     }
   </style>
 
+  <script>
+  (function () {
+    const slider = document.getElementById('localitySlider');
+    const prevBtn = document.querySelector('.locality-prev');
+    const nextBtn = document.querySelector('.locality-next');
+
+    if (!slider || !prevBtn || !nextBtn) return;
+
+    function getStepWidth() {
+      const card = slider.querySelector('.locality-card');
+      if (!card) return 320;
+      const gap = parseFloat(getComputedStyle(slider).gap) || 20;
+      return card.getBoundingClientRect().width + gap;
+    }
+
+    function updateArrows() {
+      const maxScroll = slider.scrollWidth - slider.clientWidth;
+      prevBtn.disabled = slider.scrollLeft <= 2;
+      nextBtn.disabled = slider.scrollLeft >= maxScroll - 2;
+    }
+
+    prevBtn.addEventListener('click', function () {
+      slider.scrollBy({ left: -getStepWidth(), behavior: 'smooth' });
+    });
+
+    nextBtn.addEventListener('click', function () {
+      slider.scrollBy({ left: getStepWidth(), behavior: 'smooth' });
+    });
+
+    slider.addEventListener('scroll', updateArrows, { passive: true });
+    window.addEventListener('resize', updateArrows);
+    updateArrows();
+  })();
+</script>
+
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
@@ -570,7 +605,100 @@
 <!-- ================= TREATMENT PILLARS SECTION END ================= -->
 
 <!-- ================= SERVICE AREAS & DIRECTIONS SECTION START ================= -->
-<section class="directions-section" id="directions">
+  <section class="directions-section" id="directions">
+  <div class="directions-container">
+    <div class="directions-header">
+      <span class="directions-badge">Strategic Location &amp; Accessibility</span>
+      <h2 class="directions-title">Serving Punawale, Hinjawadi Phase 1, Wakad, Tathawade &amp; Ravet</h2>
+      <p class="directions-subtitle">
+        Conveniently located on Kate Wasti Road (Opposite Legacy Ivy) with free on-site parking, elevator access, and extended evening hours until 8:30 PM for working professionals and families.
+      </p>
+    </div>
+
+    <div class="locality-slider-wrap">
+      <button type="button" class="locality-arrow locality-prev" aria-label="View previous locality" disabled>
+        &#8249;
+      </button>
+
+      <div class="locality-grid" id="localitySlider" role="region" aria-label="Nearby areas served">
+        <!-- Card 1: Hinjawadi -->
+        <article class="locality-card">
+          <div class="commute-badge">🚗 5–7 Mins Commute</div>
+          <h3 class="locality-name">
+            <a href="/dentist-near-hinjawadi.html">Dentist near Hinjawadi Phase 1</a>
+          </h3>
+          <p class="locality-desc">
+            Working in Hinjawadi IT Park? Our clinic is conveniently located via the Hinjawadi-Marunji link road, making evening and Sunday appointments easier for busy professionals.
+          </p>
+          <ul class="locality-points">
+            <li><strong>Quick Route:</strong> Via Marunji-Kate Wasti Road</li>
+            <li><strong>Ideal For:</strong> Evening root canals, aligner reviews &amp; urgent dental care</li>
+            <li><strong>Open Weekends:</strong> Saturday &amp; Sunday until 8:30 PM</li>
+          </ul>
+          <a href="/dentist-near-hinjawadi.html" class="locality-cta">View Hinjawadi Route &amp; Timings →</a>
+        </article>
+
+        <!-- Card 2: Wakad -->
+        <article class="locality-card">
+          <div class="commute-badge">🚗 6–8 Mins Commute</div>
+          <h3 class="locality-name">
+            <a href="/dentist-near-wakad.html">Dental Clinic near Wakad</a>
+          </h3>
+          <p class="locality-desc">
+            Convenient for patients travelling from Wakad and nearby connectors, with easy access to the clinic at Swaraaj Heights and on-site parking facilities.
+          </p>
+          <ul class="locality-points">
+            <li><strong>Quick Route:</strong> Via Mumbai-Bangalore Highway bypass toward Kate Wasti</li>
+            <li><strong>Ideal For:</strong> Pediatric dentistry, braces, implants &amp; routine checkups</li>
+            <li><strong>Parking:</strong> Free building/on-site parking</li>
+          </ul>
+          <a href="/dentist-near-wakad.html" class="locality-cta">View Wakad Route &amp; Services →</a>
+        </article>
+
+        <!-- Card 3: Tathawade -->
+        <article class="locality-card">
+          <div class="commute-badge">🚗 3–5 Mins Commute</div>
+          <h3 class="locality-name">
+            <a href="/dentist-near-tathawade.html">Dentist near Tathawade</a>
+          </h3>
+          <p class="locality-desc">
+            Conveniently positioned for nearby Tathawade residents and students who need routine check-ups, urgent dental visits, or restorative treatment.
+          </p>
+          <ul class="locality-points">
+            <li><strong>Quick Route:</strong> Directly along Kate Wasti Road</li>
+            <li><strong>Ideal For:</strong> Same-day consultations &amp; single-sitting RCT assessment</li>
+            <li><strong>Access:</strong> Elevator access to 1st Floor (Shop 103)</li>
+          </ul>
+          <a href="/dentist-near-tathawade.html" class="locality-cta">View Tathawade Route &amp; Details →</a>
+        </article>
+
+        <!-- Card 4: Ravet (Revealed via Next Arrow) -->
+        <article class="locality-card">
+          <div class="commute-badge">🚗 10–14 Mins Commute</div>
+          <h3 class="locality-name">
+            <a href="/dentist-near-ravet.html">Dentist near Ravet &amp; Kiwale</a>
+          </h3>
+          <p class="locality-desc">
+            Just 4–5 km from Mukai Chowk, D-Mart Ravet, Sector 29 &amp; 32A via the Punawale Underpass—with transparent 2026 fees, parking, and Sunday hours.
+          </p>
+          <ul class="locality-points">
+            <li><strong>Quick Route:</strong> NH-48 Service Road → Punawale Underpass → Kate Wasti Rd</li>
+            <li><strong>Ideal For:</strong> Family check-ups, single-sitting RCTs, braces &amp; senior implants</li>
+            <li><strong>Open Weekends:</strong> Saturday &amp; Sunday until 8:30 PM</li>
+          </ul>
+          <a href="/dentist-near-ravet.html" class="locality-cta">View Ravet Route, Fees &amp; Timings →</a>
+        </article>
+      </div>
+
+      <button type="button" class="locality-arrow locality-next" aria-label="View next locality (Ravet)">
+        &#8250;
+      </button>
+    </div>
+
+    <p class="locality-swipe-hint">Use the arrow buttons to browse all 4 nearby areas</p>
+  </div>
+</section>
+<!-- <section class="directions-section" id="directions">
   <div class="directions-container">
     <div class="directions-header">
       <span class="directions-badge">Strategic Location &amp; Accessibility</span>
@@ -626,7 +754,7 @@
           <li><strong>Access:</strong> Elevator access to 1st Floor (Shop 103)</li>
         </ul>
       </article>
-    </div>
+    </div> -->
 
     <div class="directions-map-box">
       <div class="map-info-pane">
