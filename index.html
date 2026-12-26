@@ -153,183 +153,310 @@
 
   <!-- Unified JSON-LD Structured Data (@graph — Zero Duplicate Microdata Entities) -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebSite",
-        "@id": "https://aestheticadental.github.io/#website",
-        "url": "https://aestheticadental.github.io/",
-        "name": "Aesthetica Dental Clinic",
-        "description": "Multispeciality dental clinic in Punawale, Pune led by Dr. Prachi Gupta Garg (BDS, Certified Cosmetologist).",
-        "inLanguage": "en-IN",
-        "publisher": { "@id": "https://aestheticadental.github.io/#dentist" }
-      },
-      {
-        "@type": "WebPage",
-        "@id": "https://aestheticadental.github.io/#webpage",
-        "url": "https://aestheticadental.github.io/",
-        "name": "Best Dentist in Punawale, Pune | Aesthetica Dental Clinic",
-        "isPartOf": { "@id": "https://aestheticadental.github.io/#website" },
-        "about": { "@id": "https://aestheticadental.github.io/#dentist" },
-        "dateModified": "2026-12-23",
-        "inLanguage": "en-IN"
-      },
-      {
-        "@type": ["Dentist", "MedicalClinic"],
-        "@id": "https://aestheticadental.github.io/#dentist",
-        "name": "Aesthetica Dental Clinic",
-        "alternateName": "Aesthetica Dental & Skin Care Clinic",
-        "description": "Doctor-led multispeciality dental clinic in Punawale, Pune headed by Dr. Prachi Gupta Garg (BDS, Certified Cosmetologist, Reg. No. A-37039). Services include single-sitting rotary root canals, PFM & monolithic zirconia crowns, dental implants, braces, clear aligners, E-Max veneers, dental bonding, pediatric dentistry, ultrasonic scaling, and digital RVG X-rays.",
-        "url": "https://aestheticadental.github.io/",
-        "telephone": "+919226680164",
-        "email": "aestheticadentalpunawale@gmail.com",
-        "image": "https://aestheticadental.github.io/images/clinic-og-banner.jpg",
-        "logo": "https://aestheticadental.github.io/logo.webp",
-        "priceRange": "₹₹",
-        "currenciesAccepted": "INR",
-        "paymentAccepted": "Cash, UPI, Debit Card, Credit Card, EMI on select treatments",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "168",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "1st Floor, Shop No. 103, Swaraaj Heights, Kate Wasti Road, Opp. Legacy Ivy, Kate Wasti",
-          "addressLocality": "Punawale, Pimpri-Chinchwad",
-          "addressRegion": "Maharashtra",
-          "postalCode": "411033",
-          "addressCountry": "IN"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": 18.6232211,
-          "longitude": 73.7317516
-        },
-        "hasMap": "https://maps.google.com/maps?cid=2958390942464955493",
-        "areaServed": [
-          { "@type": "AdministrativeArea", "name": "Punawale" },
-          { "@type": "AdministrativeArea", "name": "Kate Wasti" },
-          { "@type": "AdministrativeArea", "name": "Marunji" },
-          { "@type": "AdministrativeArea", "name": "Hinjawadi" },
-          { "@type": "AdministrativeArea", "name": "Wakad" },
-          { "@type": "AdministrativeArea", "name": "Tathawade" },
-          { "@type": "AdministrativeArea", "name": "Ravet" },
-          { "@type": "AdministrativeArea", "name": "Kiwale" },
-          { "@type": "AdministrativeArea", "name": "Pimpri-Chinchwad" },
-          { "@type": "AdministrativeArea", "name": "Pune" }
-        ],
-        "openingHoursSpecification": [
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-            "opens": "10:15",
-            "closes": "20:30"
-          }
-        ],
-        "medicalSpecialty": [
-          "https://schema.org/Dentistry",
-          "https://schema.org/Endodontics",
-          "https://schema.org/Orthodontics"
-        ],
-        "availableService": [
-          { "@type": "MedicalProcedure", "name": "Single-Sitting Root Canal Treatment (RCT)", "url": "https://aestheticadental.github.io/root-canal-treatment-punawale.html" },
-          { "@type": "MedicalProcedure", "name": "Dental Implants", "url": "https://aestheticadental.github.io/dental-implants-punawale.html" },
-          { "@type": "MedicalProcedure", "name": "Braces Treatment (Metal & Ceramic)", "url": "https://aestheticadental.github.io/braces-treatment-punawale.html" },
-          { "@type": "MedicalProcedure", "name": "Clear Aligners (Invisible Braces)", "url": "https://aestheticadental.github.io/clear-aligners-punawale.html" },
-          { "@type": "MedicalProcedure", "name": "Smile Makeover & E-Max Porcelain Veneers", "url": "https://aestheticadental.github.io/smile-makeover-veneers-punawale.html" },
-          { "@type": "MedicalProcedure", "name": "Dental Bonding & Tooth Repair", "url": "https://aestheticadental.github.io/dental-bonding-punawale.html" },
-          { "@type": "MedicalProcedure", "name": "Dental Crowns (PFM & Monolithic Zirconia)", "url": "https://aestheticadental.github.io/blog/dental-crown-types-cost-after-rct.html" },
-          { "@type": "MedicalProcedure", "name": "Pediatric Dentistry", "url": "https://aestheticadental.github.io/pediatric-dentist-punawale.html" },
-          { "@type": "MedicalProcedure", "name": "Teeth Cleaning & Ultrasonic Scaling", "url": "https://aestheticadental.github.io/teeth-cleaning-scaling-punawale.html" },
-          { "@type": "MedicalProcedure", "name": "Digital RVG Dental X-Ray", "url": "https://aestheticadental.github.io/dental-x-ray-near-me.html" }
-        ],
-        "employee": { "@id": "https://aestheticadental.github.io/#dr-prachi" },
-        "sameAs": [
-          "https://maps.google.com/maps?cid=2958390942464955493",
-          "https://instagram.com/aesthetica.dental.punawale",
-          "https://www.linkedin.com/in/prachi-gupta-0b67a9190/",
-          "https://www.youtube.com/@AestheticaDentalClinic"
-        ]
-      },
-      {
-        "@type": "Person",
-        "@id": "https://aestheticadental.github.io/#dr-prachi",
-        "name": "Dr. Prachi Gupta Garg",
-        "jobTitle": "Lead Dentist & Certified Cosmetologist",
-        "url": "https://aestheticadental.github.io/about-dr-prachi-gupta-garg.html",
-        "image": "https://aestheticadental.github.io/dr-prachi.webp",
-        "identifier": "Reg. No. A-37039",
-        "hasCredential": [
-          { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "Bachelor of Dental Surgery (BDS)" },
-          { "@type": "EducationalOccupationalCredential", "credentialCategory": "certificate", "name": "Certified Cosmetologist" },
-          { "@type": "EducationalOccupationalCredential", "credentialCategory": "license", "name": "Registered Dental Surgeon (Reg. No. A-37039)" }
-        ],
-        "knowsAbout": [
-          "Single-Sitting Rotary Endodontics",
-          "Dental Implants",
-          "Clear Aligners and Orthodontics",
-          "Porcelain Veneers and Smile Design",
-          "Pediatric Dentistry",
-          "Class-B Dental Sterilization"
-        ],
-        "worksFor": { "@id": "https://aestheticadental.github.io/#dentist" },
-        "sameAs": [
-          "https://www.linkedin.com/in/prachi-gupta-0b67a9190/"
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://aestheticadental.github.io/#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What is the consultation fee and cost of common dental treatments in Punawale?",
-            "acceptedAnswer": { "@type": "Answer", "text": "At Aesthetica Dental Clinic in Punawale, routine consultations are ₹300, chairside digital RVG X-rays are ₹200–₹300, ultrasonic scaling is ₹1,500–₹2,000, root canal treatment ranges from ₹3,500 to ₹8,000, PFM crowns start from ₹3,000, monolithic zirconia crowns are ₹6,500–₹10,000, metal braces are ₹25,000–₹35,000, E-Max veneers are ₹8,000–₹12,000 per tooth, and dental implants with crown range from ₹25,000 to ₹40,000." }
-          },
-          {
-            "@type": "Question",
-            "name": "Does Aesthetica Dental Clinic accept walk-ins for severe toothaches or emergency dental care?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Yes, we welcome same-day walk-ins and urgent consultations for dental emergencies, including acute toothache, broken or knocked-out teeth, loose crowns, lost fillings, and sudden facial swellings. Our clinic is open 7 days a week from 10:15 AM to 8:30 PM at Swaraaj Heights, Kate Wasti Road, Punawale. Call 092266 80164 before heading over for the earliest slot." }
-          },
-          {
-            "@type": "Question",
-            "name": "Do you provide single-sitting root canal treatment (RCT)? Is the procedure painful?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Dr. Prachi Gupta Garg performs gentle rotary root canal treatments using two-step topical numbing gel and slow local anaesthesia, digital apex locators, and low-radiation digital RVG X-rays. Many straightforward cases are completed comfortably in a single sitting, while heavily infected teeth may be staged over 2 visits." }
-          },
-          {
-            "@type": "Question",
-            "name": "Is Aesthetica Dental Clinic open on Sundays and late evenings?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Aesthetica Dental Clinic is open all 7 days of the week—Monday through Sunday—from 10:15 AM to 8:30 PM, making it easy for Hinjawadi IT professionals, Ravet/Wakad families, and school students to visit without taking weekday leave." }
-          },
-          {
-            "@type": "Question",
-            "name": "How are dental instruments sterilized at Aesthetica Dental Clinic?",
-            "acceptedAnswer": { "@type": "Answer", "text": "We follow Standard Precautions using a 7-step sterilization workflow—including enzymatic pre-soaking, ultrasonic cleaning, sealed chemical-indicator pouches, and Class-B vacuum steam autoclaving for reusable instruments and dental handpieces—paired with strictly single-use disposable gloves, needles, bibs, cups, and suction tips." }
-          },
-          {
-            "@type": "Question",
-            "name": "Is dental treatment safe during pregnancy or for diabetic patients?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Yes, with proper medical coordination. Routine cleanings and urgent treatments are safe during pregnancy (with the second trimester most comfortable for planned work) following ACOG and ADA guidelines. For diabetic patients considering dental implants, we review recent HbA1c reports (ideally 7.0% or below) and coordinate closely with your physician." }
-          },
-          {
-            "@type": "Question",
-            "name": "What orthodontic and cosmetic smile treatments do you offer for adults and children?",
-            "acceptedAnswer": { "@type": "Answer", "text": "We offer metal braces, tooth-coloured ceramic braces, custom clear aligners, single-visit composite dental bonding, professional teeth whitening, Trial Smile E-Max porcelain veneers, and gentle pediatric dentistry for children." }
-          },
-          {
-            "@type": "Question",
-            "name": "Where is the clinic located, and is there parking and elevator access?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Aesthetica Dental Clinic is located at 1st Floor, Shop No. 103, Swaraaj Heights, Kate Wasti Road, opposite Legacy Ivy, Punawale, Pune 411033—5 to 14 minutes from Hinjawadi Phase 1, Wakad, Tathawade, and Ravet—with free on-site building parking, elevator access, and wheelchair-friendly entry." }
-          }
-        ]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://aestheticadental.github.io/#website",
+      "url": "https://aestheticadental.github.io/",
+      "name": "Aesthetica Dental Clinic",
+      "description": "Multispeciality dental clinic in Punawale, Pune led by Dr. Prachi Gupta Garg (BDS, Certified Cosmetologist).",
+      "inLanguage": "en-IN",
+      "publisher": {
+        "@id": "https://aestheticadental.github.io/#dentist"
       }
-    ]
-  }
-  </script>
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://aestheticadental.github.io/#webpage",
+      "url": "https://aestheticadental.github.io/",
+      "name": "Best Dentist in Punawale, Pune | Aesthetica Dental Clinic",
+      "isPartOf": {
+        "@id": "https://aestheticadental.github.io/#website"
+      },
+      "about": {
+        "@id": "https://aestheticadental.github.io/#dentist"
+      },
+      "dateModified": "2026-12-23",
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": [
+        "Dentist",
+        "MedicalClinic"
+      ],
+      "@id": "https://aestheticadental.github.io/#dentist",
+      "name": "Aesthetica Dental Clinic",
+      "alternateName": "Aesthetica Dental & Skin Care Clinic",
+      "description": "Doctor-led multispeciality dental clinic in Punawale, Pune headed by Dr. Prachi Gupta Garg (BDS, Certified Cosmetologist, Reg. No. A-37039). Services include single-sitting rotary root canals, PFM & monolithic zirconia crowns, dental implants, braces, clear aligners, E-Max veneers, dental bonding, pediatric dentistry, ultrasonic scaling, and digital RVG X-rays.",
+      "url": "https://aestheticadental.github.io/",
+      "telephone": "+919226680164",
+      "email": "aestheticadentalpunawale@gmail.com",
+      "image": "https://aestheticadental.github.io/images/clinic-og-banner.jpg",
+      "logo": "https://aestheticadental.github.io/logo.webp",
+      "priceRange": "₹₹",
+      "currenciesAccepted": "INR",
+      "paymentAccepted": "Cash, UPI, Debit Card, Credit Card, EMI on select treatments",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "168",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1st floor, Shop no 103, Swaraaj Heights, Kate Wasti Rd, opp. Legacy IVy, Kate Wasti",
+        "addressLocality": "Punawale, Pimpri-Chinchwad",
+        "addressRegion": "Maharashtra",
+        "postalCode": "411033",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 18.6232211,
+        "longitude": 73.7317516
+      },
+      "hasMap": "https://maps.google.com/maps?cid=2958390942464955493",
+      "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "Punawale"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Kate Wasti"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Marunji"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Hinjawadi"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Wakad"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Tathawade"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Ravet"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Kiwale"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Pimpri-Chinchwad"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Pune"
+        }
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "10:15",
+          "closes": "20:30"
+        }
+      ],
+      "medicalSpecialty": [
+        "https://schema.org/Dentistry",
+        "https://schema.org/Endodontics",
+        "https://schema.org/Orthodontics"
+      ],
+      "availableService": [
+        {
+          "@type": "MedicalProcedure",
+          "name": "Single-Sitting Root Canal Treatment (RCT)",
+          "url": "https://aestheticadental.github.io/root-canal-treatment-punawale.html"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Dental Implants",
+          "url": "https://aestheticadental.github.io/dental-implants-punawale.html"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Braces Treatment (Metal & Ceramic)",
+          "url": "https://aestheticadental.github.io/braces-treatment-punawale.html"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Clear Aligners (Invisible Braces)",
+          "url": "https://aestheticadental.github.io/clear-aligners-punawale.html"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Smile Makeover & E-Max Porcelain Veneers",
+          "url": "https://aestheticadental.github.io/smile-makeover-veneers-punawale.html"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Dental Bonding & Tooth Repair",
+          "url": "https://aestheticadental.github.io/dental-bonding-punawale.html"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Dental Crowns (PFM & Monolithic Zirconia)",
+          "url": "https://aestheticadental.github.io/blog/dental-crown-types-cost-after-rct.html"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Pediatric Dentistry",
+          "url": "https://aestheticadental.github.io/pediatric-dentist-punawale.html"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Teeth Cleaning & Ultrasonic Scaling",
+          "url": "https://aestheticadental.github.io/teeth-cleaning-scaling-punawale.html"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Digital RVG Dental X-Ray",
+          "url": "https://aestheticadental.github.io/dental-x-ray-near-me.html"
+        }
+      ],
+      "employee": {
+        "@id": "https://aestheticadental.github.io/#dr-prachi"
+      },
+      "sameAs": [
+        "https://maps.google.com/maps?cid=2958390942464955493",
+        "https://instagram.com/aesthetica.dental.punawale",
+        "https://www.linkedin.com/in/prachi-gupta-0b67a9190/",
+        "https://www.youtube.com/@AestheticaDentalClinic"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://aestheticadental.github.io/#dr-prachi",
+      "name": "Dr. Prachi Gupta Garg",
+      "jobTitle": "Lead Dentist & Certified Cosmetologist",
+      "url": "https://aestheticadental.github.io/about-dr-prachi-gupta-garg.html",
+      "image": "https://aestheticadental.github.io/dr-prachi.webp",
+      "identifier": "Reg. No. A-37039",
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "degree",
+          "name": "Bachelor of Dental Surgery (BDS)"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "certificate",
+          "name": "Certified Cosmetologist"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "license",
+          "name": "Registered Dental Surgeon (Reg. No. A-37039)"
+        }
+      ],
+      "knowsAbout": [
+        "Single-Sitting Rotary Endodontics",
+        "Dental Implants",
+        "Clear Aligners and Orthodontics",
+        "Porcelain Veneers and Smile Design",
+        "Pediatric Dentistry",
+        "Class-B Dental Sterilization"
+      ],
+      "worksFor": {
+        "@id": "https://aestheticadental.github.io/#dentist"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/prachi-gupta-0b67a9190/"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://aestheticadental.github.io/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the consultation fee and cost of common dental treatments in Punawale?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At Aesthetica Dental Clinic in Punawale, routine consultations are ₹300, chairside digital RVG X-rays are ₹200–₹300, ultrasonic scaling is ₹1,500–₹2,000, root canal treatment ranges from ₹3,500 to ₹8,000, PFM crowns start from ₹3,000, monolithic zirconia crowns are ₹6,500–₹10,000, metal braces are ₹25,000–₹35,000, E-Max veneers are ₹8,000–₹12,000 per tooth, and dental implants with crown range from ₹25,000 to ₹40,000."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Aesthetica Dental Clinic accept walk-ins for severe toothaches or emergency dental care?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, we welcome same-day walk-ins and urgent consultations for dental emergencies, including acute toothache, broken or knocked-out teeth, loose crowns, lost fillings, and sudden facial swellings. Our clinic is open 7 days a week from 10:15 AM to 8:30 PM at Swaraaj Heights, Kate Wasti Road, Punawale. Call 092266 80164 before heading over for the earliest slot."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you provide single-sitting root canal treatment (RCT)? Is the procedure painful?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Dr. Prachi Gupta Garg performs gentle rotary root canal treatments using two-step topical numbing gel and slow local anaesthesia, digital apex locators, and low-radiation digital RVG X-rays. Many straightforward cases are completed comfortably in a single sitting, while heavily infected teeth may be staged over 2 visits."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Aesthetica Dental Clinic open on Sundays and late evenings?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Aesthetica Dental Clinic is open all 7 days of the week—Monday through Sunday—from 10:15 AM to 8:30 PM, making it easy for Hinjawadi IT professionals, Ravet/Wakad families, and school students to visit without taking weekday leave."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How are dental instruments sterilized at Aesthetica Dental Clinic?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We follow Standard Precautions using a 7-step sterilization workflow—including enzymatic pre-soaking, ultrasonic cleaning, sealed chemical-indicator pouches, and Class-B vacuum steam autoclaving for reusable instruments and dental handpieces—paired with strictly single-use disposable gloves, needles, bibs, cups, and suction tips."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is dental treatment safe during pregnancy or for diabetic patients?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, with proper medical coordination. Routine cleanings and urgent treatments are safe during pregnancy (with the second trimester most comfortable for planned work) following ACOG and ADA guidelines. For diabetic patients considering dental implants, we review recent HbA1c reports (ideally 7.0% or below) and coordinate closely with your physician."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What orthodontic and cosmetic smile treatments do you offer for adults and children?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We offer metal braces, tooth-coloured ceramic braces, custom clear aligners, single-visit composite dental bonding, professional teeth whitening, Trial Smile E-Max porcelain veneers, and gentle pediatric dentistry for children."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is the clinic located, and is there parking and elevator access?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Aesthetica Dental Clinic is located at 1st Floor, Shop No. 103, Swaraaj Heights, Kate Wasti Road, opposite Legacy Ivy, Punawale, Pune 411033—5 to 14 minutes from Hinjawadi Phase 1, Wakad, Tathawade, and Ravet—with free on-site building parking, elevator access, and wheelchair-friendly entry."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 
 <body>
@@ -349,7 +476,7 @@
       <li><a href="/service-areas.html" class="nav-link">Areas</a></li>
       <li><a href="/about-dr-prachi-gupta-garg.html" class="nav-link">Our Doctor</a></li>
       <li><a href="/sterilization-patient-safety.html" class="nav-link">Safety</a></li>
-      <li><a href="/blog/index.html" class="nav-link">Blog</a></li>
+      <li><a href="/blog/" class="nav-link">Blog</a></li>
       <li><a href="/contact-us.html" class="nav-link">Contact</a></li>
     </ul>
     <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle navigation menu">
@@ -403,7 +530,7 @@
   <div class="stats-grid">
     <div class="stat-item"><span class="stat-num">500+</span><span class="stat-label">Happy Patients</span></div>
     <div class="stat-item"><span class="stat-num">10+</span><span class="stat-label">Years Clinical Experience</span></div>
-    <div class="stat-item"><span class="stat-num">7 Days</span><span class="stat-label">Open 10:15 AM – 8:30 PM</span></div>
+    <div class="stat-item"><span class="stat-num">7 Days</span><span class="stat-label">Open 10:15 AM–8:30 PM</span></div>
     <div class="stat-item"><span class="stat-num">4.9 ★</span><span class="stat-label">168 Google Reviews</span></div>
   </div>
 </div>
@@ -416,7 +543,7 @@
       <span class="adc-summary-badge">Verified Local Info</span>
     </div>
     <p class="adc-summary-lead">
-      <strong>Aesthetica Dental Clinic</strong> is a doctor-led dental clinic at <strong>1st Floor, Shop No. 103, Swaraaj Heights, Kate Wasti Road, Opp. Legacy Ivy, Punawale, Pune 411033</strong>, headed by <strong>Dr. Prachi Gupta Garg</strong> (BDS, Certified Cosmetologist, Reg. No. A-37039). Open <strong>Monday to Sunday (10:15 AM – 8:30 PM)</strong> with Class-B vacuum autoclaving, chairside digital RVG X-rays, elevator access, and free on-site parking—serving Punawale, Hinjawadi Phase 1, Wakad, Tathawade, and Ravet.
+      <strong>Aesthetica Dental Clinic</strong> is a doctor-led dental clinic at <strong>1st floor, Shop no 103, Swaraaj Heights, Kate Wasti Rd, opp. Legacy IVy, Kate Wasti, Punawale, Pimpri-Chinchwad, Maharashtra 411033</strong>, headed by <strong>Dr. Prachi Gupta Garg</strong> (BDS, Certified Cosmetologist, Reg. No. A-37039). Open <strong>Monday to Sunday (10:15 AM–8:30 PM)</strong> with Class-B vacuum autoclaving, chairside digital RVG X-rays, elevator access, and free on-site parking—serving Punawale, Hinjawadi Phase 1, Wakad, Tathawade, and Ravet.
     </p>
     <div class="adc-fee-wrap">
       <table class="adc-fee-table">
@@ -728,14 +855,14 @@
             <span class="detail-icon" aria-hidden="true">📍</span>
             <div class="detail-text">
               <strong>Clinic Address:</strong><br>
-              1st Floor, Shop No. 103, Swaraaj Heights, Kate Wasti Road, Opp. Legacy Ivy, Kate Wasti, Punawale, Pimpri-Chinchwad, Pune 411033
+              1st floor, Shop no 103, Swaraaj Heights, Kate Wasti Rd, opp. Legacy IVy, Kate Wasti, Punawale, Pimpri-Chinchwad, Maharashtra 411033
             </div>
           </div>
           <div class="detail-row">
             <span class="detail-icon" aria-hidden="true">🕒</span>
             <div class="detail-text">
               <strong>Clinic Timings:</strong><br>
-              Open 7 Days a Week: 10:15 AM – 8:30 PM (Including Sundays)
+              Open 7 Days a Week: 10:15 AM–8:30 PM (Including Sundays)
             </div>
           </div>
           <div class="detail-row">
@@ -782,7 +909,7 @@
         <h2 class="section-title">Why Choose Aesthetica Dental Clinic in Punawale?</h2>
         <p>We combine conservative clinical judgement with modern diagnostics—digital RVG X-rays, rotary endodontics, digital shade matching, and strict 7-step Class-B vacuum sterilization—so you receive clear answers instead of pushy upselling.</p>
         <p>Whether you need urgent pain relief after a sleepless night, safe dental care during pregnancy, HbA1c-guided implants for diabetic parents, or a conservative smile refresh before a wedding, you see the same experienced dentist from consultation to final follow-up.</p>
-        <p>With 7-day hours (10:15 AM – 8:30 PM), transparent written fees, elevator access, and dedicated building parking, families across Punawale, Hinjawadi, Wakad, Tathawade, and Ravet make us their long-term dental home.</p>
+        <p>With 7-day hours (10:15 AM–8:30 PM), transparent written fees, elevator access, and dedicated building parking, families across Punawale, Hinjawadi, Wakad, Tathawade, and Ravet make us their long-term dental home.</p>
       </div>
       <div class="about-features">
         <div class="feature-item"><div class="feature-icon" aria-hidden="true">🏆</div><div><div class="feature-title">Same Doctor Every Visit</div><div class="feature-desc">Consistent care directly from Dr. Prachi Gupta Garg (Reg. No. A-37039).</div></div></div>
@@ -860,7 +987,7 @@
     </div>
 
     <div class="view-all-wrapper">
-      <a href="/blog/index.html" class="view-all-btn">View All Dental Guides &amp; Articles →</a>
+      <a href="/blog/" class="view-all-btn">View All Dental Guides &amp; Articles →</a>
     </div>
   </div>
 </section>
@@ -912,7 +1039,7 @@
 
       <details class="faq-item">
         <summary class="faq-question"><span>Where is the clinic located, and is there parking and elevator access?</span><span class="faq-icon" aria-hidden="true"></span></summary>
-        <div class="faq-answer"><p>Aesthetica Dental Clinic is located at 1st Floor, Shop No. 103, Swaraaj Heights, Kate Wasti Road, opposite Legacy Ivy, Punawale, Pune 411033—5 to 14 minutes from Hinjawadi Phase 1, Wakad, Tathawade, and Ravet—with free on-site building parking, elevator access, and wheelchair-friendly entry.</p></div>
+        <div class="faq-answer"><p>Aesthetica Dental Clinic is located at 1st floor, Shop no 103, Swaraaj Heights, Kate Wasti Rd, opp. Legacy IVy, Kate Wasti, Punawale, Pimpri-Chinchwad, Maharashtra 411033—5 to 14 minutes from Hinjawadi Phase 1, Wakad, Tathawade, and Ravet—with free on-site building parking, elevator access, and wheelchair-friendly entry.</p></div>
       </details>
     </div>
 
@@ -969,11 +1096,11 @@
         <h3>Visit Aesthetica Dental Clinic</h3>
         <address style="font-style:normal;">
           <p style="opacity:.88;line-height:1.75;font-size:.93rem;margin-bottom:.35rem;">
-            1st Floor, Shop No. 103, Swaraaj Heights, Kate Wasti Road, Opp. Legacy Ivy, Kate Wasti, Punawale, Pimpri-Chinchwad, Maharashtra 411033
+            1st floor, Shop no 103, Swaraaj Heights, Kate Wasti Rd, opp. Legacy IVy, Kate Wasti, Punawale, Pimpri-Chinchwad, Maharashtra 411033
           </p>
           <div class="clinic-hours">
             <p><strong>🕙 Clinic Hours</strong></p>
-            <p>Monday – Sunday: <strong>10:15 AM – 8:30 PM</strong><br>Open all 7 days including Sundays.<br>Walk-ins welcome · Appointments preferred.</p>
+            <p>Monday – Sunday: <strong>10:15 AM–8:30 PM</strong><br>Open all 7 days including Sundays.<br>Walk-ins welcome · Appointments preferred.</p>
           </div>
           <div class="contact-methods">
             <div class="contact-item"><a href="tel:+919226680164"><div class="contact-icon" aria-hidden="true">📞</div><div class="contact-details"><h4>Call Us</h4><p>092266 80164</p></div></a></div>
@@ -1035,7 +1162,7 @@
           <h3>Connect with Us</h3>
           <a href="tel:+919226680164" class="footer-phone">
             <span class="footer-phone-icon" aria-hidden="true">📞</span>
-            <span>+91 92266 80164</span>
+            <span>092266 80164</span>
           </a>
           <div class="footer-socials">
             <a href="https://instagram.com/aesthetica.dental.punawale" target="_blank" rel="noopener noreferrer" aria-label="Aesthetica Dental Clinic on Instagram" class="footer-social">Instagram</a>
@@ -1085,7 +1212,7 @@
           <li><a href="/emergency-dental-care-punawale.html">Emergency Dental Care</a></li>
           <li><a href="/nri-dental-care-pune.html">NRI Dental Care in Pune</a></li>
           <li><a href="/dental-tourism-pune.html">Dental Tourism Pune</a></li>
-          <li><a href="/blog/index.html">Dental Health Blog</a></li>
+          <li><a href="/blog/">Dental Health Blog</a></li>
           <li><a href="/contact-us.html">Contact Us</a></li>
           <li><a href="/sitemap.html">HTML Sitemap</a> · <a href="/privacy-policy.html">Privacy</a></li>
         </ul>

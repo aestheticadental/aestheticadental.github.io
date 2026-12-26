@@ -224,60 +224,168 @@
 
   <!-- ══ JSON-LD Schema ══ -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "MedicalWebPage",
-    "name": "All Dental Services in Punawale, Pune — Aesthetica Dental Clinic",
-    "url": "https://aestheticadental.github.io/services.html",
-    "description": "Complete listing of dental services at Aesthetica Dental Clinic, Punawale — root canal, implants, aligners, whitening, veneers, paediatric dentistry, scaling and restorative care.",
-    "provider": {
-      "@type": "Dentist",
-      "name": "Aesthetica Dental Clinic",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "168",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "telephone": "+919226680164",
-      "url": "https://aestheticadental.github.io/",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "1st floor, Shop no 103, Swaraaj Heights, Kate Wasti Rd, opp. Legacy IVy, Kate Wasti",
-        "addressLocality": "Punawale",
-        "addressRegion": "Maharashtra",
-        "postalCode": "411033",
-        "addressCountry": "IN"
-      },
-      "openingHoursSpecification": [{
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "name": "All Dental Services in Punawale, Pune — Aesthetica Dental Clinic",
+  "url": "https://aestheticadental.github.io/services.html",
+  "description": "Complete listing of dental services at Aesthetica Dental Clinic, Punawale — root canal, implants, aligners, whitening, veneers, paediatric dentistry, scaling and restorative care.",
+  "provider": {
+    "@type": "Dentist",
+    "name": "Aesthetica Dental Clinic",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "168",
+      "bestRating": "5",
+      "worstRating": "1"
+    },
+    "telephone": "+919226680164",
+    "url": "https://aestheticadental.github.io/",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1st floor, Shop no 103, Swaraaj Heights, Kate Wasti Rd, opp. Legacy IVy, Kate Wasti",
+      "addressLocality": "Punawale, Pimpri-Chinchwad",
+      "addressRegion": "Maharashtra",
+      "postalCode": "411033",
+      "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+      {
         "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
         "opens": "10:15",
         "closes": "20:30"
-      }],
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Dental Services",
-        "itemListElement": [
-          { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Root Canal Treatment",        "url": "https://aestheticadental.github.io/root-canal-treatment-punawale.html" }, "priceSpecification": { "@type": "PriceSpecification", "price": "3500", "priceCurrency": "INR", "maxPrice": "8000" } },
-          { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Dental Implants",            "url": "https://aestheticadental.github.io/dental-implants-punawale.html" }, "priceSpecification": { "@type": "PriceSpecification", "price": "25000", "priceCurrency": "INR", "maxPrice": "45000" } },
-          { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Clear Aligners",            "url": "https://aestheticadental.github.io/clear-aligners-punawale.html" }, "priceSpecification": { "@type": "PriceSpecification", "price": "60000", "priceCurrency": "INR", "maxPrice": "120000" } },
-          { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Teeth Whitening",           "url": "https://aestheticadental.github.io/teeth-whitening-punawale.html" }, "priceSpecification": { "@type": "PriceSpecification", "price": "4000",  "priceCurrency": "INR", "maxPrice": "8000" } },
-          { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Porcelain Veneers",         "url": "https://aestheticadental.github.io/veneers-punawale.html" }, "priceSpecification": { "@type": "PriceSpecification", "price": "8000",  "priceCurrency": "INR", "maxPrice": "15000" } },
-          { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Paediatric Dentistry",      "url": "https://aestheticadental.github.io/pediatric-dentist-punawale.html" } },
-          { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Teeth Cleaning & Scaling",  "url": "https://aestheticadental.github.io/teeth-cleaning-scaling-punawale.html" }, "priceSpecification": { "@type": "PriceSpecification", "price": "800", "priceCurrency": "INR", "maxPrice": "1500" } },
-          { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Restorative Dentistry",     "url": "https://aestheticadental.github.io/restorative-dentistry-punawale.html" }, "priceSpecification": { "@type": "PriceSpecification", "price": "800", "priceCurrency": "INR", "maxPrice": "18000" } }
-        ]
       }
-    },
-    "author": {
-      "@type": "Person",
-      "name": "Dr. Prachi Gupta Garg",
-      "jobTitle": "BDS, Certified Cosmetologist"
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Dental Services",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "MedicalProcedure",
+            "name": "Root Canal Treatment",
+            "url": "https://aestheticadental.github.io/root-canal-treatment-punawale.html"
+          },
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "price": "3500",
+            "priceCurrency": "INR",
+            "maxPrice": "8000"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "MedicalProcedure",
+            "name": "Dental Implants",
+            "url": "https://aestheticadental.github.io/dental-implants-punawale.html"
+          },
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "price": "25000",
+            "priceCurrency": "INR",
+            "maxPrice": "45000"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "MedicalProcedure",
+            "name": "Clear Aligners",
+            "url": "https://aestheticadental.github.io/clear-aligners-punawale.html"
+          },
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "price": "60000",
+            "priceCurrency": "INR",
+            "maxPrice": "120000"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "MedicalProcedure",
+            "name": "Teeth Whitening",
+            "url": "https://aestheticadental.github.io/teeth-whitening-punawale.html"
+          },
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "price": "4000",
+            "priceCurrency": "INR",
+            "maxPrice": "8000"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "MedicalProcedure",
+            "name": "Porcelain Veneers",
+            "url": "https://aestheticadental.github.io/veneers-punawale.html"
+          },
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "price": "8000",
+            "priceCurrency": "INR",
+            "maxPrice": "15000"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "MedicalProcedure",
+            "name": "Paediatric Dentistry",
+            "url": "https://aestheticadental.github.io/pediatric-dentist-punawale.html"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "MedicalProcedure",
+            "name": "Teeth Cleaning & Scaling",
+            "url": "https://aestheticadental.github.io/teeth-cleaning-scaling-punawale.html"
+          },
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "price": "800",
+            "priceCurrency": "INR",
+            "maxPrice": "1500"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "MedicalProcedure",
+            "name": "Restorative Dentistry",
+            "url": "https://aestheticadental.github.io/restorative-dentistry-punawale.html"
+          },
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "price": "800",
+            "priceCurrency": "INR",
+            "maxPrice": "18000"
+          }
+        }
+      ]
     }
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Prachi Gupta Garg",
+    "jobTitle": "BDS, Certified Cosmetologist"
   }
-  </script>
+}
+</script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -301,21 +409,32 @@
     ]
   }
   </script>
+<!-- Universal 4-Column SEO Footer CSS -->
+<style id="adc-global-footer-css">
+.adc-global-footer{background:#0f172a;color:#94a3b8;padding:48px 20px 26px;font-size:.89rem;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6}
+.adc-gf-grid{max-width:1140px;margin:0 auto 30px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px}
+.adc-gf-col h4{color:#fff;font-size:1rem;font-weight:700;margin:0 0 11px}
+.adc-gf-col p{line-height:1.64;margin:0 0 9px;color:#94a3b8}
+.adc-gf-col ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:7px}
+.adc-gf-col a{color:#cbd5e1;text-decoration:none;transition:color .15s}
+.adc-gf-col a:hover{color:#38bdf8;text-decoration:underline}
+.adc-gf-bottom{max-width:1140px;margin:0 auto;border-top:1px solid #334155;padding-top:18px;text-align:center;font-size:.81rem;color:#94a3b8}
+.adc-gf-bottom a{color:#38bdf8;text-decoration:none;margin:0 4px}
+.adc-gf-bottom a:hover{text-decoration:underline}
+</style>
 </head>
 
 <body>
 
 <!-- ══ BREADCRUMB — inline for SEO ══ -->
 <nav class="breadcrumb" aria-label="Breadcrumb" style="margin-top:72px;">
-  <ol itemscope itemtype="https://schema.org/BreadcrumbList">
-    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-      <a href="/" itemprop="item"><span itemprop="name">Home</span></a>
-      <meta itemprop="position" content="1">
-    </li>
-    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-      <span itemprop="name" aria-current="page">Services</span>
-      <meta itemprop="position" content="2">
-    </li>
+  <ol>
+    <li>
+      <a href="/"><span>Home</span></a>
+      </li>
+    <li>
+      <span aria-current="page">Services</span>
+      </li>
   </ol>
 </nav>
 
@@ -353,18 +472,14 @@
       <div class="category-label">⚡ Restorative &amp; Emergency</div>
 
       <!-- Root Canal -->
-      <article class="service-row" itemscope itemtype="https://schema.org/MedicalProcedure">
-        <meta itemprop="name" content="Root Canal Treatment in Punawale">
-        <meta itemprop="url" content="https://aestheticadental.github.io/root-canal-treatment-punawale.html">
+      <article class="service-row">
         <div class="service-row-inner">
           <div class="service-row-icon" aria-hidden="true">⚡</div>
           <div class="service-row-body">
             <h2>Root Canal Treatment (RCT) in Punawale</h2>
-            <p itemprop="description">Save your infected or severely decayed tooth with painless root canal treatment using rotary endodontics and digital X-rays. Completed in 1–2 sittings under local anaesthesia — most patients are surprised by how comfortable the procedure is. A crown is recommended after treatment for long-lasting protection.</p>
+            <p>Save your infected or severely decayed tooth with painless root canal treatment using rotary endodontics and digital X-rays. Completed in 1–2 sittings under local anaesthesia — most patients are surprised by how comfortable the procedure is. A crown is recommended after treatment for long-lasting protection.</p>
             <div class="service-row-tags">
-              <span class="tag price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
-                <meta itemprop="priceCurrency" content="INR">
-                <meta itemprop="price" content="3500">
+              <span class="tag price">
                 From ₹3,500
               </span>
               <span class="tag time">1–2 Sittings</span>
@@ -381,14 +496,12 @@
       </article>
 
       <!-- Restorative -->
-      <article class="service-row" itemscope itemtype="https://schema.org/MedicalProcedure">
-        <meta itemprop="name" content="Restorative Dentistry in Punawale">
-        <meta itemprop="url" content="https://aestheticadental.github.io/restorative-dentistry-punawale.html">
+      <article class="service-row">
         <div class="service-row-inner">
           <div class="service-row-icon" aria-hidden="true">🔧</div>
           <div class="service-row-body">
             <h2>Restorative Dentistry in Punawale</h2>
-            <p itemprop="description">Repair chipped, cracked, decayed or damaged teeth with tooth-coloured composite fillings, dental crowns, bridges, inlays and onlays. All restorations are shade-matched to your natural teeth for a completely invisible finish. Also includes post-and-core build-up and full-mouth rehabilitation.</p>
+            <p>Repair chipped, cracked, decayed or damaged teeth with tooth-coloured composite fillings, dental crowns, bridges, inlays and onlays. All restorations are shade-matched to your natural teeth for a completely invisible finish. Also includes post-and-core build-up and full-mouth rehabilitation.</p>
             <div class="service-row-tags">
               <span class="tag price">Fillings from ₹800</span>
               <span class="tag price">Crowns from ₹5,000</span>
@@ -405,14 +518,12 @@
       </article>
 
       <!-- Teeth Cleaning -->
-      <article class="service-row" itemscope itemtype="https://schema.org/MedicalProcedure">
-        <meta itemprop="name" content="Teeth Cleaning & Scaling in Punawale">
-        <meta itemprop="url" content="https://aestheticadental.github.io/teeth-cleaning-scaling-punawale.html">
+      <article class="service-row">
         <div class="service-row-inner">
           <div class="service-row-icon" aria-hidden="true">🔬</div>
           <div class="service-row-body">
             <h2>Teeth Cleaning &amp; Scaling in Punawale</h2>
-            <p itemprop="description">Professional ultrasonic scaling and polishing removes plaque, tartar and surface stains that brushing cannot reach — preventing gum disease, bad breath and tooth loss. Deep cleaning (scaling & root planing) is available for patients with gum disease. Recommended every 6 months for all patients.</p>
+            <p>Professional ultrasonic scaling and polishing removes plaque, tartar and surface stains that brushing cannot reach — preventing gum disease, bad breath and tooth loss. Deep cleaning (scaling & root planing) is available for patients with gum disease. Recommended every 6 months for all patients.</p>
             <div class="service-row-tags">
               <span class="tag price">From ₹800</span>
               <span class="tag time">30–45 Minutes</span>
@@ -429,14 +540,12 @@
       </article>
 
        <!-- Emergency -->
-      <article class="service-row" itemscope itemtype="https://schema.org/MedicalProcedure">
-        <meta itemprop="name" content="Emergency Dental Care in Punawale">
-        <meta itemprop="url" content="https://aestheticadental.github.io/emergency-dental-care-punawale.html">
+      <article class="service-row">
         <div class="service-row-inner">
           <div class="service-row-icon" aria-hidden="true">⚡</div>
           <div class="service-row-body">
             <h2>Emergency Dentist in Punawale</h2>
-            <p itemprop="description">Don't endure agonizing dental pain. Led by Dr. Prachi Gupta Garg, Aesthetica Dental Clinic provides prompt, same-day relief for acute toothaches, broken teeth, facial swellings, and traumatic dental injuries. Open 7 days a week with low-radiation digital X-rays and gentle care.</p>
+            <p>Don't endure agonizing dental pain. Led by Dr. Prachi Gupta Garg, Aesthetica Dental Clinic provides prompt, same-day relief for acute toothaches, broken teeth, facial swellings, and traumatic dental injuries. Open 7 days a week with low-radiation digital X-rays and gentle care.</p>
             <div class="service-row-tags">
               <span class="tag price">From ₹400</span>
               <span class="tag time">30–45 Minutes</span>
@@ -456,14 +565,12 @@
       <div class="category-label" style="margin-top:2.5rem;">🦷 Tooth Replacement</div>
 
       <!-- Implants -->
-      <article class="service-row" itemscope itemtype="https://schema.org/MedicalProcedure">
-        <meta itemprop="name" content="Dental Implants in Punawale">
-        <meta itemprop="url" content="https://aestheticadental.github.io/dental-implants-punawale.html">
+      <article class="service-row">
         <div class="service-row-inner">
           <div class="service-row-icon" aria-hidden="true">🦷</div>
           <div class="service-row-body">
             <h2>Dental Implants in Punawale</h2>
-            <p itemprop="description">The gold standard for replacing missing teeth. A titanium implant fuses permanently with your jawbone and is topped with a custom-matched crown — looking, feeling and functioning exactly like a natural tooth. Prevents bone loss, requires no damage to adjacent teeth, and lasts a lifetime with normal care.</p>
+            <p>The gold standard for replacing missing teeth. A titanium implant fuses permanently with your jawbone and is topped with a custom-matched crown — looking, feeling and functioning exactly like a natural tooth. Prevents bone loss, requires no damage to adjacent teeth, and lasts a lifetime with normal care.</p>
             <div class="service-row-tags">
               <span class="tag price">From ₹25,000 per tooth</span>
               <span class="tag time">3–6 Month Process</span>
@@ -483,14 +590,12 @@
       <div class="category-label" style="margin-top:2.5rem;">😁 Orthodontics &amp; Alignment</div>
 
       <!-- Aligners & Braces -->
-      <article class="service-row" itemscope itemtype="https://schema.org/MedicalProcedure">
-        <meta itemprop="name" content="Clear Aligners & Braces in Punawale">
-        <meta itemprop="url" content="https://aestheticadental.github.io/clear-aligners-punawale.html">
+      <article class="service-row">
         <div class="service-row-inner">
           <div class="service-row-icon" aria-hidden="true">😁</div>
           <div class="service-row-body">
             <h2>Clear Aligners &amp; Braces in Punawale</h2>
-            <p itemprop="description">Straighten your teeth with nearly invisible clear aligners — removable, comfortable and discreet. Ideal for working professionals and adults. Also offering traditional metal braces (most effective for complex cases) and ceramic braces (tooth-coloured, less visible). A digital smile preview is created before treatment begins.</p>
+            <p>Straighten your teeth with nearly invisible clear aligners — removable, comfortable and discreet. Ideal for working professionals and adults. Also offering traditional metal braces (most effective for complex cases) and ceramic braces (tooth-coloured, less visible). A digital smile preview is created before treatment begins.</p>
             <div class="service-row-tags">
               <span class="tag price">Aligners from ₹60,000</span>
               <span class="tag price">Braces from ₹25,000</span>
@@ -508,14 +613,12 @@
       </article>
 
       <!-- Digital Dental X-Ray & Chairside Diagnostics -->
-      <article class="service-row" itemscope itemtype="https://schema.org/MedicalProcedure">
-        <meta itemprop="name" content="Digital Dental RVG X-Ray in Punawale">
-        <meta itemprop="url" content="https://aestheticadental.github.io/dental-x-ray-near-me.html">
+      <article class="service-row">
         <div class="service-row-inner">
           <div class="service-row-icon" aria-hidden="true">🔬</div>
           <div class="service-row-body">
             <h2>Digital Dental RVG X-Ray in Punawale</h2>
-            <p itemprop="description">Instant chairside radiovisiography (RVG) digital imaging with 90% lower radiation than traditional film. Pinpoints hidden cavities, root infections, bone levels, and impacted wisdom teeth in seconds to enable precise, conservative treatment planning.</p>
+            <p>Instant chairside radiovisiography (RVG) digital imaging with 90% lower radiation than traditional film. Pinpoints hidden cavities, root infections, bone levels, and impacted wisdom teeth in seconds to enable precise, conservative treatment planning.</p>
             <div class="service-row-tags">
               <span class="tag price">From ₹200</span>
               <span class="tag time">Instant 2-Minute Scans</span>
@@ -536,14 +639,12 @@
       <div class="category-label" style="margin-top:2.5rem;">✨ Cosmetic Dentistry</div>
 
       <!-- Whitening -->
-      <article class="service-row" itemscope itemtype="https://schema.org/MedicalProcedure">
-        <meta itemprop="name" content="Teeth Whitening in Punawale">
-        <meta itemprop="url" content="https://aestheticadental.github.io/teeth-whitening-punawale.html">
+      <article class="service-row">
         <div class="service-row-inner">
           <div class="service-row-icon" aria-hidden="true">✨</div>
           <div class="service-row-body">
             <h2>Teeth Whitening in Punawale</h2>
-            <p itemprop="description">Professional in-clinic whitening using clinically proven agents to lighten teeth 4–8 shades in a single 45–60 minute session. Safe, supervised, and far more effective than over-the-counter strips or gels. Removes stains from tea, coffee, tobacco and natural ageing. Results last 1–3 years.</p>
+            <p>Professional in-clinic whitening using clinically proven agents to lighten teeth 4–8 shades in a single 45–60 minute session. Safe, supervised, and far more effective than over-the-counter strips or gels. Removes stains from tea, coffee, tobacco and natural ageing. Results last 1–3 years.</p>
             <div class="service-row-tags">
               <span class="tag price">From ₹4,000</span>
               <span class="tag time">Single Session</span>
@@ -560,14 +661,12 @@
       </article>
 
       <!-- Veneers -->
-      <article class="service-row" itemscope itemtype="https://schema.org/MedicalProcedure">
-        <meta itemprop="name" content="Veneers & Dental Crowns in Punawale">
-        <meta itemprop="url" content="https://aestheticadental.github.io/veneers-punawale.html">
+      <article class="service-row">
         <div class="service-row-inner">
           <div class="service-row-icon" aria-hidden="true">💎</div>
           <div class="service-row-body">
             <h2>Veneers &amp; Dental Crowns in Punawale</h2>
-            <p itemprop="description">Transform chipped, stained, gapped or misshapen teeth with precision-crafted porcelain veneers. Digital shade-matching ensures a perfectly natural result. Dental crowns (ceramic, zirconia or PFM) restore full strength and appearance to severely damaged or root-canal-treated teeth. Full smile makeovers (6–10 veneers) available.</p>
+            <p>Transform chipped, stained, gapped or misshapen teeth with precision-crafted porcelain veneers. Digital shade-matching ensures a perfectly natural result. Dental crowns (ceramic, zirconia or PFM) restore full strength and appearance to severely damaged or root-canal-treated teeth. Full smile makeovers (6–10 veneers) available.</p>
             <div class="service-row-tags">
               <span class="tag price">Veneers from ₹8,000/tooth</span>
               <span class="tag price">Crowns from ₹5,000</span>
@@ -587,14 +686,12 @@
       <div class="category-label" style="margin-top:2.5rem;">🧒 Paediatric Dentistry</div>
 
       <!-- Paediatric -->
-      <article class="service-row" itemscope itemtype="https://schema.org/MedicalProcedure">
-        <meta itemprop="name" content="Paediatric Dentist in Punawale">
-        <meta itemprop="url" content="https://aestheticadental.github.io/pediatric-dentist-punawale.html">
+      <article class="service-row">
         <div class="service-row-inner">
           <div class="service-row-icon" aria-hidden="true">🧒</div>
           <div class="service-row-body">
             <h2>Paediatric Dentist in Punawale</h2>
-            <p itemprop="description">Gentle, child-friendly dental care for children from their very first tooth through to teenage years. Dr. Prachi uses a calm, patient tell-show-do technique that makes dental visits stress-free and even enjoyable. Services include check-ups, fluoride treatments, pit & fissure sealants, tooth-coloured fillings, space maintainers and early orthodontic assessment.</p>
+            <p>Gentle, child-friendly dental care for children from their very first tooth through to teenage years. Dr. Prachi uses a calm, patient tell-show-do technique that makes dental visits stress-free and even enjoyable. Services include check-ups, fluoride treatments, pit & fissure sealants, tooth-coloured fillings, space maintainers and early orthodontic assessment.</p>
             <div class="service-row-tags">
               <span class="tag price">Check-up from ₹200</span>
               <span class="tag time">Recommended from Age 1</span>
@@ -611,14 +708,12 @@
       <div class="category-label" style="margin-top:2.5rem;">🛡️ Advanced Clinical Care &amp; Patient Safety</div>
 
       <!-- Sterilization & Infection Control -->
-      <article class="service-row" itemscope itemtype="https://schema.org/MedicalProcedure">
-        <meta itemprop="name" content="Dental Sterilization & Patient Safety">
-        <meta itemprop="url" content="https://aestheticadental.github.io/sterilization-patient-safety.html">
+      <article class="service-row">
         <div class="service-row-inner">
           <div class="service-row-icon" aria-hidden="true">🛡️</div>
           <div class="service-row-body">
             <h2>Dental Sterilization &amp; Patient Safety Standards</h2>
-            <p itemprop="description">Hospital-grade 4-tier infection control protocol. Features Class-B vacuum autoclaving, 100% sealed disposable pouches opened chairside in front of you, purified RO waterlines, and medical surface disinfection meeting international CDC benchmarks.</p>
+            <p>Hospital-grade 4-tier infection control protocol. Features Class-B vacuum autoclaving, 100% sealed disposable pouches opened chairside in front of you, purified RO waterlines, and medical surface disinfection meeting international CDC benchmarks.</p>
             <div class="service-row-tags">
               <span class="tag">Class-B Autoclave</span>
               <span class="tag">100% Sealed Pouches</span>
@@ -634,14 +729,12 @@
       </article>
 
       <!-- TMJ & Night Guards -->
-      <article class="service-row" itemscope itemtype="https://schema.org/MedicalProcedure">
-        <meta itemprop="name" content="TMJ Disorder & Teeth Grinding Night Guards">
-        <meta itemprop="url" content="https://aestheticadental.github.io/tmj-bruxism-night-guards-punawale.html">
+      <article class="service-row">
         <div class="service-row-inner">
           <div class="service-row-icon" aria-hidden="true">😴</div>
           <div class="service-row-body">
             <h2>TMJ Disorder &amp; Bruxism Night Guards</h2>
-            <p itemprop="description">Relieve nocturnal jaw clenching, teeth grinding, morning tension headaches, and TMJ clicking. Custom dual-laminate precision night guards fabricated specifically for Hinjawadi and Wakad working professionals to protect enamel and relax facial muscles.</p>
+            <p>Relieve nocturnal jaw clenching, teeth grinding, morning tension headaches, and TMJ clicking. Custom dual-laminate precision night guards fabricated specifically for Hinjawadi and Wakad working professionals to protect enamel and relax facial muscles.</p>
             <div class="service-row-tags">
               <span class="tag price">Custom Dual-Laminate</span>
               <span class="tag">Jaw Pain Relief</span>
@@ -657,14 +750,12 @@
       </article>
 
       <!-- Smile Makeover & Veneers -->
-      <article class="service-row" itemscope itemtype="https://schema.org/MedicalProcedure">
-        <meta itemprop="name" content="Cosmetic Smile Makeover & Veneers">
-        <meta itemprop="url" content="https://aestheticadental.github.io/smile-makeover-veneers-punawale.html">
+      <article class="service-row">
         <div class="service-row-inner">
           <div class="service-row-icon" aria-hidden="true">💎</div>
           <div class="service-row-body">
             <h2>Cosmetic Smile Makeovers &amp; Porcelain Veneers</h2>
-            <p itemprop="description">Transform your smile with custom E-max ceramic veneers, diastema (gap) closure, and aesthetic smile design. Minimal tooth reduction protocols delivered by certified clinical cosmetologist Dr. Prachi Gupta Garg.</p>
+            <p>Transform your smile with custom E-max ceramic veneers, diastema (gap) closure, and aesthetic smile design. Minimal tooth reduction protocols delivered by certified clinical cosmetologist Dr. Prachi Gupta Garg.</p>
             <div class="service-row-tags">
               <span class="tag">E-max Ceramic</span>
               <span class="tag">Gap Closure</span>
@@ -680,14 +771,12 @@
       </article>
 
       <!-- Diabetic & Cardiac Dental Care -->
-      <article class="service-row" itemscope itemtype="https://schema.org/MedicalProcedure">
-        <meta itemprop="name" content="Diabetic & Cardiac Patient Dental Care">
-        <meta itemprop="url" content="https://aestheticadental.github.io/diabetic-cardiac-dental-care-pune.html">
+      <article class="service-row">
         <div class="service-row-inner">
           <div class="service-row-icon" aria-hidden="true">❤️</div>
           <div class="service-row-body">
             <h2>Dental Care for Diabetic &amp; Cardiac Patients</h2>
-            <p itemprop="description">Evidence-based safety protocols for patients with Type 2 diabetes, high blood pressure, cardiac stents, or those taking blood thinners. Includes HbA1c screening, adrenaline-free local anesthesia, antibiotic prophylaxis, and physician coordination.</p>
+            <p>Evidence-based safety protocols for patients with Type 2 diabetes, high blood pressure, cardiac stents, or those taking blood thinners. Includes HbA1c screening, adrenaline-free local anesthesia, antibiotic prophylaxis, and physician coordination.</p>
             <div class="service-row-tags">
               <span class="tag">HbA1c Monitored</span>
               <span class="tag">Adrenaline-Free Options</span>
@@ -703,14 +792,12 @@
       </article>
 
       <!-- Laser Dentistry & Gum Depigmentation -->
-      <article class="service-row" itemscope itemtype="https://schema.org/MedicalProcedure">
-        <meta itemprop="name" content="Laser Dentistry & Gum Depigmentation">
-        <meta itemprop="url" content="https://aestheticadental.github.io/laser-dentistry-gum-depigmentation-punawale.html">
+      <article class="service-row">
         <div class="service-row-inner">
           <div class="service-row-icon" aria-hidden="true">⚡</div>
           <div class="service-row-body">
             <h2>Laser Dentistry &amp; Gum Depigmentation</h2>
-            <p itemprop="description">Scalpel-free diode laser soft tissue procedures. Painless cosmetic lightening for dark brown or purplish gums, laser gingivectomy for gummy smiles, suture-free frenectomies, and rapid 5-day recovery.</p>
+            <p>Scalpel-free diode laser soft tissue procedures. Painless cosmetic lightening for dark brown or purplish gums, laser gingivectomy for gummy smiles, suture-free frenectomies, and rapid 5-day recovery.</p>
             <div class="service-row-tags">
               <span class="tag">Diode Soft-Tissue Laser</span>
               <span class="tag">No Scalpels or Sutures</span>
@@ -916,7 +1003,7 @@
   <!-- ══════════════════════════
        FAQ
   ══════════════════════════ -->
-  <section class="faq-section" id="faq" itemscope itemtype="https://schema.org/FAQPage">
+  <section class="faq-section" id="faq">
     <div class="container">
       <div class="section-header">
         <h2 class="section-title">Services — Frequently Asked Questions</h2>
@@ -924,45 +1011,45 @@
       </div>
       <div class="faq-grid">
 
-        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <h3 itemprop="name">What dental services does Aesthetica offer in Punawale?</h3>
-          <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
-            <p itemprop="text">Aesthetica Dental Clinic offers root canal treatment, dental implants, clear aligners, braces, teeth whitening, porcelain veneers, dental crowns, paediatric dentistry, professional teeth cleaning & scaling, and restorative dentistry (fillings, bridges, inlays). All services are provided by Dr. Prachi Gupta Garg (BDS, Certified Cosmetologist, DCI Registered).</p>
+        <div class="faq-item">
+          <h3>What dental services does Aesthetica offer in Punawale?</h3>
+          <div>
+            <p>Aesthetica Dental Clinic offers root canal treatment, dental implants, clear aligners, braces, teeth whitening, porcelain veneers, dental crowns, paediatric dentistry, professional teeth cleaning & scaling, and restorative dentistry (fillings, bridges, inlays). All services are provided by Dr. Prachi Gupta Garg (BDS, Certified Cosmetologist, DCI Registered).</p>
           </div>
         </div>
 
-        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <h3 itemprop="name">Which is the most affordable treatment at Aesthetica?</h3>
-          <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
-            <p itemprop="text">The most affordable treatments are dental consultation (₹200–₹500), teeth cleaning / scaling (from ₹800) and tooth-coloured fillings (from ₹800 per tooth). These are also the most important preventive treatments — catching problems early saves significant cost later.</p>
+        <div class="faq-item">
+          <h3>Which is the most affordable treatment at Aesthetica?</h3>
+          <div>
+            <p>The most affordable treatments are dental consultation (₹200–₹500), teeth cleaning / scaling (from ₹800) and tooth-coloured fillings (from ₹800 per tooth). These are also the most important preventive treatments — catching problems early saves significant cost later.</p>
           </div>
         </div>
 
-        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <h3 itemprop="name">Does Aesthetica offer cosmetic dental treatments?</h3>
-          <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
-            <p itemprop="text">Yes. Aesthetica specialises in cosmetic dentistry — teeth whitening (from ₹4,000), porcelain veneers (from ₹8,000 per tooth), clear aligners for invisible teeth straightening, and full smile makeovers. Dr. Prachi holds an additional certification in cosmetology, giving her a precise aesthetic eye for cosmetic cases.</p>
+        <div class="faq-item">
+          <h3>Does Aesthetica offer cosmetic dental treatments?</h3>
+          <div>
+            <p>Yes. Aesthetica specialises in cosmetic dentistry — teeth whitening (from ₹4,000), porcelain veneers (from ₹8,000 per tooth), clear aligners for invisible teeth straightening, and full smile makeovers. Dr. Prachi holds an additional certification in cosmetology, giving her a precise aesthetic eye for cosmetic cases.</p>
           </div>
         </div>
 
-        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <h3 itemprop="name">Is there a children's dentist at Aesthetica?</h3>
-          <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
-            <p itemprop="text">Yes. Aesthetica offers dedicated paediatric dentistry for children of all ages. Dr. Prachi uses a calm, child-friendly tell-show-do approach that makes dental visits stress-free. Services include check-ups, fluoride treatments, pit & fissure sealants, fillings, space maintainers and early orthodontic assessment. Recommended from age 1.</p>
+        <div class="faq-item">
+          <h3>Is there a children's dentist at Aesthetica?</h3>
+          <div>
+            <p>Yes. Aesthetica offers dedicated paediatric dentistry for children of all ages. Dr. Prachi uses a calm, child-friendly tell-show-do approach that makes dental visits stress-free. Services include check-ups, fluoride treatments, pit & fissure sealants, fillings, space maintainers and early orthodontic assessment. Recommended from age 1.</p>
           </div>
         </div>
 
-        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <h3 itemprop="name">Are all services available on Sundays?</h3>
-          <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
-            <p itemprop="text">Yes. All dental services at Aesthetica are available Monday through Sunday, 10:15 AM to 8:30 PM, including public holidays. Call +91 92266 80164 or WhatsApp to book any treatment on any day of the week.</p>
+        <div class="faq-item">
+          <h3>Are all services available on Sundays?</h3>
+          <div>
+            <p>Yes. All dental services at Aesthetica are available Monday through Sunday, 10:15 AM to 8:30 PM, including public holidays. Call 092266 80164 or WhatsApp to book any treatment on any day of the week.</p>
           </div>
         </div>
 
-        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <h3 itemprop="name">Is EMI available for expensive treatments?</h3>
-          <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
-            <p itemprop="text">Yes. EMI is available on high-value treatments including dental implants, clear aligners, full smile makeovers and full-mouth rehabilitation. Ask at the clinic for EMI partner details. We accept Cash, UPI (GPay, PhonePe, Paytm) and Debit/Credit Cards for all treatments.</p>
+        <div class="faq-item">
+          <h3>Is EMI available for expensive treatments?</h3>
+          <div>
+            <p>Yes. EMI is available on high-value treatments including dental implants, clear aligners, full smile makeovers and full-mouth rehabilitation. Ask at the clinic for EMI partner details. We accept Cash, UPI (GPay, PhonePe, Paytm) and Debit/Credit Cards for all treatments.</p>
           </div>
         </div>
 
@@ -978,24 +1065,23 @@
       <div class="contact-grid">
         <div class="contact-info">
           <h3>Book Any Dental Treatment in Punawale</h3>
-          <address itemscope itemtype="https://schema.org/Dentist" style="font-style:normal;">
-            <meta itemprop="name" content="Aesthetica Dental Clinic">
-            <p itemprop="address" itemscope itemtype="https://schema.org/PostalAddress"
+          <address style="font-style:normal;">
+            <p
                style="opacity:.85;font-size:.9rem;line-height:1.75;margin-bottom:.25rem;">
-              <span itemprop="streetAddress">1st floor, Shop no 103, Swaraaj Heights, Kate Wasti Rd, opp. Legacy IVy, Kate Wasti</span><br>
-              <span itemprop="addressLocality">Punawale</span>,
-              <span itemprop="addressRegion">Maharashtra</span> –
-              <span itemprop="postalCode">411033</span>
+              <span>1st floor, Shop no 103, Swaraaj Heights, Kate Wasti Rd, opp. Legacy IVy, Kate Wasti</span><br>
+              <span>Punawale</span>,
+              <span>Maharashtra</span> –
+              <span>411033</span>
             </p>
             <div class="clinic-hours">
-              <p itemprop="openingHours" content="Mo-Su 10:15-20:30">
-                🕙 <strong>Mon – Sun: 10:15 AM – 8:30 PM</strong><br>
+              <p content="Mo-Su 10:15-20:30">
+                🕙 <strong>Mon – Sun: 10:15 AM–8:30 PM</strong><br>
                 Open all 7 days including Sundays &amp; public holidays.
               </p>
             </div>
             <div class="contact-methods">
               <div class="contact-item">
-                <a href="tel:+919226680164" itemprop="telephone" content="+919226680164">
+                <a href="tel:+919226680164" content="+919226680164">
                   <div class="contact-icon">📞</div>
                   <div class="contact-details"><h4>Call Us</h4><p>092266 80164</p></div>
                 </a>
@@ -1007,7 +1093,7 @@
                 </a>
               </div>
               <div class="contact-item">
-                <a href="https://maps.google.com/?q=Aesthetica+Dental+Clinic+Punawale" target="_blank" rel="noopener" itemprop="hasMap">
+                <a href="https://maps.google.com/?q=Aesthetica+Dental+Clinic+Punawale" target="_blank" rel="noopener">
                   <div class="contact-icon">📍</div>
                   <div class="contact-details"><h4>Get Directions</h4><p>Kate Wasti Road, Punawale</p></div>
                 </a>
@@ -1038,35 +1124,59 @@
 
 </main>
 
-  <footer class="footer" role="contentinfo">
-    <div class="container">
-      <div class="footer-links" style="display:flex;flex-wrap:wrap;justify-content:center;gap:1rem 1.5rem;margin-bottom:1.5rem;">
-        <a href="root-canal-treatment-punawale.html">Root Canal</a>
-        <a href="dental-implants-punawale.html">Dental Implants</a>
-        <a href="clear-aligners-punawale.html">Clear Aligners</a>
-        <a href="teeth-whitening-punawale.html">Teeth Whitening</a>
-        <a href="veneers-punawale.html">Veneers &amp; Crowns</a>
-        <a href="pediatric-dentist-punawale.html">Pediatric Dentistry</a>
-        <a href="teeth-cleaning-scaling-punawale.html">Teeth Cleaning</a>
-        <a href="restorative-dentistry-punawale.html">Restorative Fillings</a>
-        <a href="emergency-dental-care-punawale.html">Emergency Dental Care</a>
-        <a href="dental-tourism-pune.html">Dental Tourism</a>
-        <a href="dental-treatment-costs-punawale.html">Treatment Costs</a>
-        <a href="service-areas.html">Areas We Serve</a>
-        <a href="blog/dental-clinic-faq.html">FAQs</a>
-        <a href="blog/index.html">Blog</a>
-        <a href="sitemap.html">HTML Sitemap</a>
-        <a href="contact-us.html">Contact Us</a>
-        <a href="privacy-policy.html">Privacy Policy</a>
-      </div>
-      <p class="footer-copy" style="text-align:center;font-size:0.86rem;line-height:1.7;color:#94a3b8;margin-top:1rem;">
-        &copy; 2026 Aesthetica Dental Clinic &middot;
-        1st floor, Shop no 103, Swaraaj Heights, Kate Wasti Rd, opp. Legacy IVy, Kate Wasti, Punawale, Pimpri-Chinchwad, Maharashtra 411033<br>
-        Phone: <a href="tel:+919226680164" style="color:#38bdf8;text-decoration:none;">092266 80164</a> &middot;
-        Hours: Monday-Sunday 10:15 am–8:30 pm
-      </p>
+  <footer class="adc-global-footer">
+  <div class="adc-gf-grid">
+    <div class="adc-gf-col">
+      <h4>Aesthetica Dental Clinic</h4>
+      <p>Led by Dr. Prachi Gupta Garg (BDS, Certified Cosmetologist, Reg. No. A-37039).<br>1st floor, Shop no 103, Swaraaj Heights, Kate Wasti Rd, opp. Legacy IVy, Kate Wasti, Punawale, Pimpri-Chinchwad, Maharashtra 411033</p>
+      <p><strong>Phone / WhatsApp:</strong> <a href="tel:+919226680164">092266 80164</a><br><strong>Open 7 Days:</strong> Mon&ndash;Sun, 10:15 AM &ndash; 8:30 PM<br><a href="https://maps.google.com/maps?cid=2958390942464955493" target="_blank" rel="noopener noreferrer">View on Google Maps &rarr;</a></p>
     </div>
-  </footer>
+    <div class="adc-gf-col">
+      <h4>Dental Treatments</h4>
+      <ul>
+        <li><a href="/root-canal-treatment-punawale.html">Root Canal Treatment</a></li>
+        <li><a href="/dental-implants-punawale.html">Dental Implants in Punawale</a></li>
+        <li><a href="/braces-treatment-punawale.html">Braces Treatment &amp; Cost</a></li>
+        <li><a href="/clear-aligners-punawale.html">Clear Aligners (Invisible Braces)</a></li>
+        <li><a href="/smile-makeover-veneers-punawale.html">Smile Makeover &amp; Veneers</a></li>
+        <li><a href="/dental-bonding-punawale.html">Dental Bonding &amp; Repair</a></li>
+        <li><a href="/pediatric-dentist-punawale.html">Pediatric Dentistry</a></li>
+        <li><a href="/teeth-cleaning-scaling-punawale.html">Teeth Cleaning &amp; Scaling</a></li>
+        <li><a href="/dental-x-ray-near-me.html">Digital RVG Dental X-Ray</a></li>
+      </ul>
+    </div>
+    <div class="adc-gf-col">
+      <h4>Patient Guides &amp; Costs</h4>
+      <ul>
+        <li><a href="/dental-treatment-costs-punawale.html">2026 Dental Treatment Fee Guide</a></li>
+        <li><a href="/blog/dental-crown-types-cost-after-rct.html">Dental Crown Types &amp; Cost After RCT</a></li>
+        <li><a href="/root-canal-aftercare-punawale.html">Root Canal Aftercare &amp; Diet Guide</a></li>
+        <li><a href="/blog/dental-treatment-during-pregnancy.html">Dental Treatment During Pregnancy</a></li>
+        <li><a href="/blog/can-diabetics-get-dental-implants.html">Can Diabetics Get Dental Implants?</a></li>
+        <li><a href="/blog/painless-dentistry-explained.html">Painless Dentistry Explained</a></li>
+        <li><a href="/sterilization-patient-safety.html">Sterilization &amp; Patient Safety</a></li>
+        <li><a href="/about-dr-prachi-gupta-garg.html">Dr. Prachi Gupta Garg</a></li>
+      </ul>
+    </div>
+    <div class="adc-gf-col">
+      <h4>Areas Served &amp; NRI Care</h4>
+      <ul>
+        <li><a href="/dentist-near-hinjawadi.html">Dentist Near Hinjawadi</a></li>
+        <li><a href="/dentist-near-wakad.html">Dentist Near Wakad</a></li>
+        <li><a href="/dentist-near-tathawade.html">Dentist Near Tathawade</a></li>
+        <li><a href="/dentist-near-ravet.html">Dentist Near Ravet</a></li>
+        <li><a href="/emergency-dental-care-punawale.html">Emergency Dental Care</a></li>
+        <li><a href="/nri-dental-care-pune.html">NRI Dental Care in Pune</a></li>
+        <li><a href="/blog/">Dental Health Blog</a></li>
+        <li><a href="/contact-us.html">Contact &amp; Appointment Booking</a></li>
+        <li><a href="/sitemap.html">HTML Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="adc-gf-bottom">
+    <p>&copy; 2026 Aesthetica Dental Clinic, Punawale, Pune. All Rights Reserved. | <a href="/">Home</a> | <a href="/services.html">Services</a> | <a href="/blog/">Dental Blog</a> | <a href="/contact-us.html">Book Appointment</a></p>
+  </div>
+</footer>
 
 <!-- Shared: header, footer, floating WA, sticky CTA, animations, tracking -->
 <script src="components.js"></script>

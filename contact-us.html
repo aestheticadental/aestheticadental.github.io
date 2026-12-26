@@ -47,7 +47,7 @@
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "1st floor, Shop no 103, Swaraaj Heights, Kate Wasti Rd, opp. Legacy IVy, Kate Wasti",
-    "addressLocality": "Punawale",
+    "addressLocality": "Punawale, Pimpri-Chinchwad",
     "addressRegion": "Maharashtra",
     "postalCode": "411033",
     "addressCountry": "IN"
@@ -147,21 +147,32 @@
       .hours-grid { grid-template-columns: auto 1fr; }
     }
   </style>
+<!-- Universal 4-Column SEO Footer CSS -->
+<style id="adc-global-footer-css">
+.adc-global-footer{background:#0f172a;color:#94a3b8;padding:48px 20px 26px;font-size:.89rem;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6}
+.adc-gf-grid{max-width:1140px;margin:0 auto 30px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px}
+.adc-gf-col h4{color:#fff;font-size:1rem;font-weight:700;margin:0 0 11px}
+.adc-gf-col p{line-height:1.64;margin:0 0 9px;color:#94a3b8}
+.adc-gf-col ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:7px}
+.adc-gf-col a{color:#cbd5e1;text-decoration:none;transition:color .15s}
+.adc-gf-col a:hover{color:#38bdf8;text-decoration:underline}
+.adc-gf-bottom{max-width:1140px;margin:0 auto;border-top:1px solid #334155;padding-top:18px;text-align:center;font-size:.81rem;color:#94a3b8}
+.adc-gf-bottom a{color:#38bdf8;text-decoration:none;margin:0 4px}
+.adc-gf-bottom a:hover{text-decoration:underline}
+</style>
 </head>
 
 <body>
 
 <!-- BREADCRUMB — inline for SEO -->
 <nav class="breadcrumb" aria-label="Breadcrumb" style="margin-top:72px;">
-  <ol itemscope itemtype="https://schema.org/BreadcrumbList">
-    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-      <a href="/" itemprop="item"><span itemprop="name">Home</span></a>
-      <meta itemprop="position" content="1">
-    </li>
-    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-      <span itemprop="name" aria-current="page">Contact Us</span>
-      <meta itemprop="position" content="2">
-    </li>
+  <ol>
+    <li>
+      <a href="/"><span>Home</span></a>
+      </li>
+    <li>
+      <span aria-current="page">Contact Us</span>
+      </li>
   </ol>
 </nav>
 
@@ -185,14 +196,12 @@
         <div>
           <div class="contact-card">
             <h2>Get in Touch</h2>
-            <address itemscope itemtype="https://schema.org/Dentist" style="font-style:normal;">
-              <meta itemprop="name" content="Aesthetica Dental Clinic">
-
+            <address style="font-style:normal;">
               <div class="contact-row">
                 <div class="contact-row-icon">📞</div>
                 <div class="contact-row-body">
                   <h3>Phone</h3>
-                  <a href="tel:+919226680164" itemprop="telephone" content="+919226680164">092266 80164</a>
+                  <a href="tel:+919226680164" content="+919226680164">092266 80164</a>
                 </div>
               </div>
 
@@ -200,7 +209,7 @@
                 <div class="contact-row-icon">💬</div>
                 <div class="contact-row-body">
                   <h3>WhatsApp</h3>
-                  <a href="https://wa.me/919226680164?text=Hello%2C%20I%20want%20to%20book%20a%20dental%20appointment." target="_blank" rel="noopener">+91 92266 80164 — Message us to book</a>
+                  <a href="https://wa.me/919226680164?text=Hello%2C%20I%20want%20to%20book%20a%20dental%20appointment." target="_blank" rel="noopener">092266 80164 — Message us to book</a>
                 </div>
               </div>
 
@@ -208,13 +217,13 @@
                 <div class="contact-row-icon">📍</div>
                 <div class="contact-row-body">
                   <h3>Address</h3>
-                  <p itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-                    <span itemprop="streetAddress">1st floor, Shop no 103, Swaraaj Heights, Kate Wasti Rd, opp. Legacy IVy, Kate Wasti</span><br>
-                    <span itemprop="addressLocality">Punawale, Pimpri-Chinchwad</span>,
-                    <span itemprop="addressRegion">Maharashtra</span>
-                    <span itemprop="postalCode">411033</span>
+                  <p>
+                    <span>1st floor, Shop no 103, Swaraaj Heights, Kate Wasti Rd, opp. Legacy IVy, Kate Wasti</span><br>
+                    <span>Punawale, Pimpri-Chinchwad</span>,
+                    <span>Maharashtra</span>
+                    <span>411033</span>
                   </p>
-                  <a href="https://maps.google.com/?q=Aesthetica+Dental+Clinic+Punawale" target="_blank" rel="noopener" itemprop="hasMap" style="margin-top:.35rem;display:inline-block;">Get Directions on Google Maps →</a>
+                  <a href="https://maps.google.com/?q=Aesthetica+Dental+Clinic+Punawale" target="_blank" rel="noopener" style="margin-top:.35rem;display:inline-block;">Get Directions on Google Maps →</a>
                 </div>
               </div>
 
@@ -222,12 +231,12 @@
                 <div class="contact-row-icon">🕙</div>
                 <div class="contact-row-body">
                   <h3>Clinic Hours</h3>
-                  <p itemprop="openingHours" content="Mo-Su 10:15-20:30" style="font-weight:600;color:var(--accent-teal);">Open All 7 Days · Monday-Sunday 10:15 am–8:30 pm</p>
+                  <p content="Mo-Su 10:15-20:30" style="font-weight:600;color:var(--accent-teal);">Open All 7 Days · Monday-Sunday 10:15 AM–8:30 PM</p>
                   <div class="hours-grid" style="margin-top:.5rem;">
-                    <span class="hours-day">Monday – Friday</span><span class="hours-time">10:15 AM – 8:30 PM</span>
-                    <span class="hours-day">Saturday</span><span class="hours-time">10:15 AM – 8:30 PM</span>
-                    <span class="hours-day">Sunday</span><span class="hours-time">10:15 AM – 8:30 PM</span>
-                    <span class="hours-day">Public Holidays</span><span class="hours-time">10:15 AM – 8:30 PM</span>
+                    <span class="hours-day">Monday – Friday</span><span class="hours-time">10:15 AM–8:30 PM</span>
+                    <span class="hours-day">Saturday</span><span class="hours-time">10:15 AM–8:30 PM</span>
+                    <span class="hours-day">Sunday</span><span class="hours-time">10:15 AM–8:30 PM</span>
+                    <span class="hours-day">Public Holidays</span><span class="hours-time">10:15 AM–8:30 PM</span>
                   </div>
                   <p style="margin-top:.65rem;font-size:.82rem;">Walk-ins welcome · Appointments preferred</p>
                 </div>
@@ -237,7 +246,7 @@
                 <div class="contact-row-icon">💳</div>
                 <div class="contact-row-body">
                   <h3>Payment Accepted</h3>
-                  <p itemprop="paymentAccepted">Cash · UPI (GPay, PhonePe, Paytm) · Debit & Credit Cards · EMI on select treatments</p>
+                  <p>Cash · UPI (GPay, PhonePe, Paytm) · Debit & Credit Cards · EMI on select treatments</p>
                 </div>
               </div>
 
@@ -316,34 +325,34 @@
   </section>
 
   <!-- MINI FAQ -->
-  <section class="faq-section" id="faq" itemscope itemtype="https://schema.org/FAQPage">
+  <section class="faq-section" id="faq">
     <div class="container">
       <div class="section-header">
         <h2 class="section-title">Quick Questions</h2>
       </div>
       <div class="faq-grid" style="max-width:900px;margin:1.5rem auto 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:1.1rem;">
-        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <h3 itemprop="name">Do I need an appointment or can I walk in?</h3>
-          <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
-            <p itemprop="text">Both are welcome. Walk-ins are accepted subject to availability. Appointments are preferred to minimise waiting time — call +91 92266 80164 or WhatsApp us to book your slot.</p>
+        <div class="faq-item">
+          <h3>Do I need an appointment or can I walk in?</h3>
+          <div>
+            <p>Both are welcome. Walk-ins are accepted subject to availability. Appointments are preferred to minimise waiting time — call 092266 80164 or WhatsApp us to book your slot.</p>
           </div>
         </div>
-        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <h3 itemprop="name">Are you open on Sundays and public holidays?</h3>
-          <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
-            <p itemprop="text">Yes. Aesthetica Dental Clinic is open every day of the week — Monday through Sunday, including public holidays — from 10:15 AM to 8:30 PM.</p>
+        <div class="faq-item">
+          <h3>Are you open on Sundays and public holidays?</h3>
+          <div>
+            <p>Yes. Aesthetica Dental Clinic is open every day of the week — Monday through Sunday, including public holidays — from 10:15 AM to 8:30 PM.</p>
           </div>
         </div>
-        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <h3 itemprop="name">What payment methods do you accept?</h3>
-          <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
-            <p itemprop="text">We accept Cash, UPI (GPay, PhonePe, Paytm), Debit Cards and Credit Cards. EMI is available on select treatments such as dental implants and clear aligners.</p>
+        <div class="faq-item">
+          <h3>What payment methods do you accept?</h3>
+          <div>
+            <p>We accept Cash, UPI (GPay, PhonePe, Paytm), Debit Cards and Credit Cards. EMI is available on select treatments such as dental implants and clear aligners.</p>
           </div>
         </div>
-        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <h3 itemprop="name">How far is the clinic from Wakad and Hinjewadi?</h3>
-          <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
-            <p itemprop="text">Aesthetica Dental Clinic is approximately 10–15 minutes from Wakad and 15–20 minutes from Hinjewadi IT Park (Phases 1, 2 & 3) by road.</p>
+        <div class="faq-item">
+          <h3>How far is the clinic from Wakad and Hinjewadi?</h3>
+          <div>
+            <p>Aesthetica Dental Clinic is approximately 10–15 minutes from Wakad and 15–20 minutes from Hinjewadi IT Park (Phases 1, 2 & 3) by road.</p>
           </div>
         </div>
       </div>
@@ -352,35 +361,59 @@
 
 </main>
 
-  <footer class="footer" role="contentinfo">
-    <div class="container">
-      <div class="footer-links" style="display:flex;flex-wrap:wrap;justify-content:center;gap:1rem 1.5rem;margin-bottom:1.5rem;">
-        <a href="root-canal-treatment-punawale.html">Root Canal</a>
-        <a href="dental-implants-punawale.html">Dental Implants</a>
-        <a href="clear-aligners-punawale.html">Clear Aligners</a>
-        <a href="teeth-whitening-punawale.html">Teeth Whitening</a>
-        <a href="veneers-punawale.html">Veneers &amp; Crowns</a>
-        <a href="pediatric-dentist-punawale.html">Pediatric Dentistry</a>
-        <a href="teeth-cleaning-scaling-punawale.html">Teeth Cleaning</a>
-        <a href="restorative-dentistry-punawale.html">Restorative Fillings</a>
-        <a href="emergency-dental-care-punawale.html">Emergency Dental Care</a>
-        <a href="dental-tourism-pune.html">Dental Tourism</a>
-        <a href="dental-treatment-costs-punawale.html">Treatment Costs</a>
-        <a href="service-areas.html">Areas We Serve</a>
-        <a href="blog/dental-clinic-faq.html">FAQs</a>
-        <a href="blog/index.html">Blog</a>
-        <a href="sitemap.html">HTML Sitemap</a>
-        <a href="contact-us.html">Contact Us</a>
-        <a href="privacy-policy.html">Privacy Policy</a>
-      </div>
-      <p class="footer-copy" style="text-align:center;font-size:0.86rem;line-height:1.7;color:#94a3b8;margin-top:1rem;">
-        &copy; 2026 Aesthetica Dental Clinic &middot;
-        1st floor, Shop no 103, Swaraaj Heights, Kate Wasti Rd, opp. Legacy IVy, Kate Wasti, Punawale, Pimpri-Chinchwad, Maharashtra 411033<br>
-        Phone: <a href="tel:+919226680164" style="color:#38bdf8;text-decoration:none;">092266 80164</a> &middot;
-        Hours: Monday-Sunday 10:15 am–8:30 pm
-      </p>
+  <footer class="adc-global-footer">
+  <div class="adc-gf-grid">
+    <div class="adc-gf-col">
+      <h4>Aesthetica Dental Clinic</h4>
+      <p>Led by Dr. Prachi Gupta Garg (BDS, Certified Cosmetologist, Reg. No. A-37039).<br>1st floor, Shop no 103, Swaraaj Heights, Kate Wasti Rd, opp. Legacy IVy, Kate Wasti, Punawale, Pimpri-Chinchwad, Maharashtra 411033</p>
+      <p><strong>Phone / WhatsApp:</strong> <a href="tel:+919226680164">092266 80164</a><br><strong>Open 7 Days:</strong> Mon&ndash;Sun, 10:15 AM &ndash; 8:30 PM<br><a href="https://maps.google.com/maps?cid=2958390942464955493" target="_blank" rel="noopener noreferrer">View on Google Maps &rarr;</a></p>
     </div>
-  </footer>
+    <div class="adc-gf-col">
+      <h4>Dental Treatments</h4>
+      <ul>
+        <li><a href="/root-canal-treatment-punawale.html">Root Canal Treatment</a></li>
+        <li><a href="/dental-implants-punawale.html">Dental Implants in Punawale</a></li>
+        <li><a href="/braces-treatment-punawale.html">Braces Treatment &amp; Cost</a></li>
+        <li><a href="/clear-aligners-punawale.html">Clear Aligners (Invisible Braces)</a></li>
+        <li><a href="/smile-makeover-veneers-punawale.html">Smile Makeover &amp; Veneers</a></li>
+        <li><a href="/dental-bonding-punawale.html">Dental Bonding &amp; Repair</a></li>
+        <li><a href="/pediatric-dentist-punawale.html">Pediatric Dentistry</a></li>
+        <li><a href="/teeth-cleaning-scaling-punawale.html">Teeth Cleaning &amp; Scaling</a></li>
+        <li><a href="/dental-x-ray-near-me.html">Digital RVG Dental X-Ray</a></li>
+      </ul>
+    </div>
+    <div class="adc-gf-col">
+      <h4>Patient Guides &amp; Costs</h4>
+      <ul>
+        <li><a href="/dental-treatment-costs-punawale.html">2026 Dental Treatment Fee Guide</a></li>
+        <li><a href="/blog/dental-crown-types-cost-after-rct.html">Dental Crown Types &amp; Cost After RCT</a></li>
+        <li><a href="/root-canal-aftercare-punawale.html">Root Canal Aftercare &amp; Diet Guide</a></li>
+        <li><a href="/blog/dental-treatment-during-pregnancy.html">Dental Treatment During Pregnancy</a></li>
+        <li><a href="/blog/can-diabetics-get-dental-implants.html">Can Diabetics Get Dental Implants?</a></li>
+        <li><a href="/blog/painless-dentistry-explained.html">Painless Dentistry Explained</a></li>
+        <li><a href="/sterilization-patient-safety.html">Sterilization &amp; Patient Safety</a></li>
+        <li><a href="/about-dr-prachi-gupta-garg.html">Dr. Prachi Gupta Garg</a></li>
+      </ul>
+    </div>
+    <div class="adc-gf-col">
+      <h4>Areas Served &amp; NRI Care</h4>
+      <ul>
+        <li><a href="/dentist-near-hinjawadi.html">Dentist Near Hinjawadi</a></li>
+        <li><a href="/dentist-near-wakad.html">Dentist Near Wakad</a></li>
+        <li><a href="/dentist-near-tathawade.html">Dentist Near Tathawade</a></li>
+        <li><a href="/dentist-near-ravet.html">Dentist Near Ravet</a></li>
+        <li><a href="/emergency-dental-care-punawale.html">Emergency Dental Care</a></li>
+        <li><a href="/nri-dental-care-pune.html">NRI Dental Care in Pune</a></li>
+        <li><a href="/blog/">Dental Health Blog</a></li>
+        <li><a href="/contact-us.html">Contact &amp; Appointment Booking</a></li>
+        <li><a href="/sitemap.html">HTML Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="adc-gf-bottom">
+    <p>&copy; 2026 Aesthetica Dental Clinic, Punawale, Pune. All Rights Reserved. | <a href="/">Home</a> | <a href="/services.html">Services</a> | <a href="/blog/">Dental Blog</a> | <a href="/contact-us.html">Book Appointment</a></p>
+  </div>
+</footer>
 
 <!-- Shared components injected here: header, footer, floating WA, sticky CTA -->
 <script src="components.js"></script>
