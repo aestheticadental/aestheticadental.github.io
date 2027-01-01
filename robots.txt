@@ -4,3 +4,4 @@ Allow: /
 
 # Direct search engine bots to the sitemap index
 Sitemap: https://aestheticadental.github.io/sitemap.xml
+Sitemap: https://aestheticadental.github.io/sitemap.txt
